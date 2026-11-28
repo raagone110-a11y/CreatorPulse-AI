@@ -13,7 +13,6 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import com.creatorpulse.ai.MainActivity
-import com.creatorpulse.ai.R
 import com.creatorpulse.ai.worker.AutoReplyWorker
 import java.util.concurrent.TimeUnit
 
