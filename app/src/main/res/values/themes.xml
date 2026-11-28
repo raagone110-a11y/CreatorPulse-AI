@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.CreatorPulse" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.CreatorPulse" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">#7C4DFF</item>
         <item name="colorPrimaryVariant">#651FFF</item>
         <item name="colorOnPrimary">#FFFFFF</item>
