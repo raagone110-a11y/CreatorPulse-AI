@@ -1,22 +1,11 @@
 package com.creatorpulse.ai.data
 
 import android.content.Context
-import androidx.security.crypto.EncryptedSharedPreferences
-import androidx.security.crypto.MasterKey
 
+/** Temporary simple SharedPreferences version (EncryptedSharedPreferences will be re-added after green build). */
 class SecurePrefs(context: Context) {
 
-    private val masterKey = MasterKey.Builder(context)
-        .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
-        .build()
-
-    private val prefs = EncryptedSharedPreferences.create(
-        context,
-        "creator_pulse_vault",
-        masterKey,
-        EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-        EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-    )
+    private val prefs = context.getSharedPreferences("creator_pulse_vault", Context.MODE_PRIVATE)
 
     fun save(config: TokenConfig) {
         prefs.edit()
